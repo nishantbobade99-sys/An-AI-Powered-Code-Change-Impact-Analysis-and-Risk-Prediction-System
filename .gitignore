@@ -27,3 +27,5 @@ storage/*
 !storage/.gitkeep
 tmp/
 *.zip
+
+backend/storage/

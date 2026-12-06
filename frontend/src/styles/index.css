@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+  html.light {
+    color-scheme: light;
+  }
+  body {
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+.react-flow__controls button {
+  background-color: #162033 !important;
+  border-color: #2a3958 !important;
+  color: #e2e8f0 !important;
+}
+
+.react-flow__controls button:hover {
+  background-color: #1f2c46 !important;
+}
+
+html.light .react-flow__controls button {
+  background-color: #ffffff !important;
+  border-color: #e2e8f0 !important;
+  color: #0f172a !important;
+}
